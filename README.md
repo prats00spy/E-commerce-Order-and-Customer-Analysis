@@ -67,6 +67,14 @@ Created an interactive dashboard using DAX measures and visualisations.
 - Region
 - Category
 
+## Dashboard Preview
+
+### Excel Dashboard
+![Excel Dashboard](Screenshots/Excel_Dashboard.png)
+
+### Power BI Dashboard
+![Power BI Dashboard](Screenshots/PowerBI_Dashboard.png)
+
 ## Key Business Insights
 
 - Technology generated the highest overall sales and profit among the three major categories.
