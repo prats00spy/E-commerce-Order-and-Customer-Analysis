@@ -70,10 +70,10 @@ Created an interactive dashboard using DAX measures and visualisations.
 ## Dashboard Preview
 
 ### Excel Dashboard
-![Excel Dashboard](Screenshots/Excel_Dashboard.png)
+EXCEL DB.png
 
 ### Power BI Dashboard
-![Power BI Dashboard](Screenshots/PowerBI_Dashboard.png)
+POWERBI DASHBOARD.png
 
 ## Key Business Insights
 
